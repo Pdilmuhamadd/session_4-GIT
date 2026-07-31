@@ -1,2 +1,2 @@
-# session_4-GIT
-Digitalskola Tugas Sesi 4 - GIT
+# session_6-Api Testing
+Digitalskola Tugas Sesi 6 - Api Testing
